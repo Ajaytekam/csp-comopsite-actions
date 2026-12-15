@@ -97,7 +97,7 @@ jobs:
           aws-region: us-east-1
 
       - name: Deploy application on EC2
-        uses: ./.github/actions/ssm-run
+        uses: Ajaytekam/composite-csp-collection/aws/ssm-run@v1
         with:
           instance-id: ${{ vars.EC2_INSTANCE_ID }}
           timeout-seconds: "300"
@@ -114,7 +114,7 @@ jobs:
 ```yaml
       - name: Run health check
         id: healthcheck
-        uses: ./.github/actions/ssm-run
+        uses: Ajaytekam/composite-csp-collection/aws/ssm-run@v1
         with:
           instance-id: ${{ vars.EC2_INSTANCE_ID }}
           commands: |
@@ -161,7 +161,7 @@ jobs:
           aws-region: ${{ vars.AWS_REGION }}
 
       - name: Run input command via SSM
-        uses: ./.github/actions/ssm-run
+        uses: Ajaytekam/composite-csp-collection/aws/ssm-run@v1
         with:
           instance-id: ${{ vars.EC2_INSTANCE_ID }}
           commands: ${{ inputs.command }}
@@ -197,7 +197,7 @@ jobs:
           aws-region: ${{ vars.AWS_REGION }}
 
       - name: Execute selected command
-        uses: ./.github/actions/ssm-run
+        uses: Ajaytekam/composite-csp-collection/ssm-run@v1
         with:
           instance-id: ${{ vars.EC2_INSTANCE_ID }}
           commands: ${{ inputs.command }}

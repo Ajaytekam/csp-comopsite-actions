@@ -129,13 +129,14 @@ jobs:
       - name: Sync code to EC2 via S3 & SSM
         id: sync
         uses: ./.github/actions/ssm-s3-sync
+        uses: Ajaytekam/composite-csp-collection/ssm-s3-sync@v1
         with:
           instance-id: ${{ vars.EC2_INSTANCE_ID }}
           s3-bucket: ${{ vars.DEPLOY_S3_BUCKET }}
           target-dir: /home/ec2-user/app
 
       - name: Rebuild and restart containers
-        uses: ./.github/actions/ssm-run
+        uses: Ajaytekam/composite-csp-collection/ssm-run@v1
         with:
           instance-id: ${{ vars.EC2_INSTANCE_ID }}
           commands: |
@@ -148,7 +149,7 @@ jobs:
 
 ```yaml
       - name: Sync built frontend assets only
-        uses: ./.github/actions/ssm-s3-sync
+        uses: Ajaytekam/composite-csp-collection/ssm-s3-sync@v1
         with:
           instance-id: ${{ vars.EC2_INSTANCE_ID }}
           s3-bucket: ${{ vars.DEPLOY_S3_BUCKET }}
