@@ -1,4 +1,6 @@
-> [!NOTE] **Composite CSP Collection** is a curated library of reusable GitHub Actions composite actions for automating Cloud Service Provider (CSP) workflows—starting with AWS—without duplicating boilerplate YAML. Each action encapsulates common cloud deployment and operations tasks (such as executing commands over AWS SSM and syncing build artifacts via S3) using short-lived OIDC credentials, structured logging, and strict error handling.
+# Composite Github Actions for CSP 
+
+**Composite CSP Collection** is a curated library of reusable GitHub Actions composite actions for automating Cloud Service Provider (CSP) workflows—starting with AWS—without duplicating boilerplate YAML. Each action encapsulates common cloud deployment and operations tasks (such as executing commands over AWS SSM and syncing build artifacts via S3) using short-lived OIDC credentials, structured logging, and strict error handling.
 
 ## List of Current Composite CSP Collection:- 
 
