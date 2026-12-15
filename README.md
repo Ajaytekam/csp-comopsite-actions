@@ -6,7 +6,7 @@
 
 - **AWS**
     - [ssm-run](aws/ssm-run/README.md) 
-    - [ssm-s3-sync](aws/ssm--s3--sync/README.md)
+    - [ssm-s3-sync](aws/ssm-s3-sync/README.md)
 - **GCP**
 - **Azure**
 
