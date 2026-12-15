@@ -5,8 +5,8 @@
 ## List of Current Composite CSP Collection:- 
 
 - **AWS**
-    - [ssm-run](aws/ssm-run/) 
-    - [ssm-s3-sync](aws/ssm--s3--sync/)
+    - [ssm-run](aws/ssm-run/README.md) 
+    - [ssm-s3-sync](aws/ssm--s3--sync/README.md)
 - **GCP**
 - **Azure**
 
